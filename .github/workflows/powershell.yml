@@ -12,7 +12,7 @@ jobs:
       - name: Run detector
         shell: pwsh
         run: |
-          $result = ./a.ps1 -Text 'раypal'
+          $result = .\a.ps1 -Text 'раypal'
           if (@($result).Count -ne 2) {
             throw "Expected 2 homoglyphs, got $(@($result).Count)"
           }
